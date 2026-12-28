@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-devanagari: "Tiro Devanagari Hindi", "Noto Serif Devanagari", serif;
+  --font-devanagari-serif: "Noto Serif Devanagari", "Tiro Devanagari Hindi", serif;
+  --font-devanagari-display: "Rozha One", "Noto Serif Devanagari", serif;
+  --font-serif-en: "Playfair Display", Georgia, serif;
+  --font-poppins: "Poppins", system-ui, sans-serif;
+  --font-laila: "Laila", "Noto Serif Devanagari", sans-serif;
+  --font-script: "Great Vibes", cursive;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+    background-color: #faf4e8;
+    font-family: var(--font-devanagari-serif);
+    scroll-behavior: smooth;
+  }
+
+  /* Prevent accidental mouse selection and dragging on all images */
+  img {
+    display: block;
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    -webkit-user-drag: none;
+    -webkit-touch-callout: none;
+  }
+}
+
+/* Seamless full-width background image container (no white lines or gaps) */
+.seamless-section {
+  display: block;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  line-height: 0;
+  font-size: 0;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+}
+
+.seamless-bg-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  vertical-align: bottom;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+}
+
+/* Hide scrollbar for clean horizontal card carousel */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
