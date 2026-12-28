@@ -35,7 +35,7 @@ export function HeroMainSection() {
       {/* Full-Width Main Background Image */}
       <img
         ref={bgImgRef}
-        src="/assets/Bg_main.png"
+        src="/assets/Bg_main.webp"
         alt="Pankaj weds Snehal"
         loading="eager"
         decoding="async"

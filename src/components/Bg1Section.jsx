@@ -9,7 +9,7 @@ export function Bg1Section() {
     >
       {/* Full-Width Seamless Bg1 Image */}
       <img
-        src="/assets/Bg1.png"
+        src="/assets/Bg1.webp"
         alt="Wedding Invitation Invocation Background"
         loading="lazy"
         decoding="async"

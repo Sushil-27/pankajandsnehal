@@ -92,7 +92,7 @@ export function Bg3CountdownSection() {
     >
       {/* Full-Width Seamless Bg3 Image */}
       <img
-        src="/assets/Bg3.png"
+        src="/assets/Bg3.webp"
         alt="Wedding Countdown Background"
         loading="lazy"
         decoding="async"

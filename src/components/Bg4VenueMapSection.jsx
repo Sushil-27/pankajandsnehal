@@ -15,7 +15,7 @@ export function Bg4VenueMapSection() {
     >
       {/* Full-Width Seamless bg4.png */}
       <img
-        src="/assets/bg4.png"
+        src="/assets/bg4.webp"
         alt="Wedding Venue Map Background"
         loading="lazy"
         decoding="async"
